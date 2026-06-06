@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0F172A;
+    color: #F8FAFC;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #0F172A, #1E293B);
+}
+
+header h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #10B981;
+}
+
+header p {
+    margin-top: 10px;
+    color: #CBD5E1;
+    font-size: 1.1rem;
+}
+
+/* Sections */
+section {
+    max-width: 1000px;
+    margin: 30px auto;
+    background: #1E293B;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    color: #10B981;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #10B981;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Skills */
+ul {
+    list-style: none;
+}
+
+li {
+    display: inline-block;
+    margin: 8px;
+    padding: 10px 18px;
+    border-radius: 25px;
+    background: #0F172A;
+    border: 1px solid #10B981;
+    color: #10B981;
+    font-weight: 500;
+}
+
+/* Project Cards */
+.card {
+    background: #0F172A;
+    margin-top: 20px;
+    padding: 20px;
+    border-left: 4px solid #10B981;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    color: #10B981;
+    margin-bottom: 10px;
+}
+
+/* Form */
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #334155;
+    background: #0F172A;
+    color: white;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #10B981;
+}
+
+/* Button */
+button {
+    background: #10B981;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#result {
+    margin-top: 10px;
+    color: #10B981;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    section {
+        margin: 15px;
+    }
+
+    li {
+        display: block;
+        text-align: center;
+    }
+}
+/* Your existing CSS above */
+
+
+/* ========================= */
+/* PROFESSIONAL ANIMATIONS */
+/* ========================= */
+
+body {
+    animation: pageLoad 0.8s ease;
+}
+
+@keyframes pageLoad {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+section {
+    opacity: 0;
+    animation: sectionReveal 0.8s ease forwards;
+}
+
+section:nth-of-type(1) {
+    animation-delay: 0.2s;
+}
+
+section:nth-of-type(2) {
+    animation-delay: 0.4s;
+}
+
+section:nth-of-type(3) {
+    animation-delay: 0.6s;
+}
+
+section:nth-of-type(4) {
+    animation-delay: 0.8s;
+}
+
+section:nth-of-type(5) {
+    animation-delay: 1s;
+}
+
+@keyframes sectionReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.skill {
+    width: 120px;
+    text-align: center;
+    padding: 20px;
+    background: #0F172A;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.skill:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(16, 185, 129, 0.25);
+}
+
+.skill i {
+    font-size: 3rem;
+    color: #10B981;
+    margin-bottom: 10px;
+}
+
+.skill p {
+    color: #F8FAFC;
+    font-weight: 500;
+}
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.skill {
+    text-align: center;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+
+.skill:hover {
+    transform: translateY(-8px);
+}
+
+.skill img {
+    width: 70px;
+    height: 70px;
+}
+
+.skill p {
+    margin-top: 10px;
+    color: #F8FAFC;
+    font-weight: 500;
+}
